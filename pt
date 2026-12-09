@@ -1,0 +1,71 @@
+const nome={
+    nome:'Harry',
+    idade: 23,
+    profissao: 'Analista de suporte'
+}
+
+nome.trabalhandoAtual = true
+
+console.log("Seu nome é", nome)
+console.log("Você trabalha atualmente", nome.trabalhandoAtual)
+
+
+
+console.log(nome.nome)
+
+nome.idade = 18
+
+console.log("Idade depois:", nome.idade)
+
+nome.cidade = 'Rio de janeiro'
+
+console.log(nome)
+
+
+function dadosPessoa(nome){
+    return "Meu nome é:"+ nome.nome+ " tenho:" + nome.idade + " de idade";
+    
+    
+}
+console.log(dadosPessoa(nome))
+
+
+const pessoas = [
+    {nome: "Beatriz",idade: 23},
+    {nome: "Anderson",idade: 21},
+    {nome: "Leandro", idade: 20},
+    {nome: "Harry", idade: 15}
+    ]
+    
+    for(let p of pessoas)
+        if(p.idade >=18){
+            console.log(`${p.nome} é maior de idade.`);
+        }else{
+            console.log(`${p.nome} É menor de idade \n.`)
+        }
+        
+        
+        const usuario ={
+            nome:"Beatriz",
+            saudacao:function(){
+                console.log("Olá eu sou "+ usuario.nome)
+            }
+        };
+        usuario.saudacao();
+        
+        
+        
+        
+        for(let chave in pessoas){
+            console.log(`${chave}: ${pessoas[chave]}`)
+        }
+        
+        
+        const produto ={
+            preco: 25,
+            quantidade: 4
+        }
+        const valorTotal = produto.preco * produto.quantidade
+        
+        console.log(`Valor total da compra: R$${valorTotal}`);
+    
